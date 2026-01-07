@@ -4,7 +4,7 @@ This is an institute undergraduate research project that revolves around buildin
 
 **Ver-1.0:** Created a KNN from scratch using elementary loops, and the libraries pandas and numpy  
 
-**Ver-2.0:** Improvisations: 
+**Ver-1.1:** Improvisations: 
 1. Replaced nested loops in the index sorting function with a dictionary
 2. Added current progress printing
 3. Modified the predictions loop such that instead of initialising counts for each possible label, every existing identified label is detected and added to the dictionary
