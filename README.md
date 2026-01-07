@@ -1,2 +1,9 @@
 # WiDS-5.0_DeepLearningFromScratch_25B1851
-WiDS 5.0 - Deep Learning From Scratch - 25B1851
+WiDS 5.0 - Deep Learning From Scratch
+Roll No. - 25B1851
+
+Ver-1.0: Created a KNN from scratch using elementary loops, and the libraries pandas and numpy
+Ver-2.0: Improvisations: 1. Replaced nested loops in the index sorting function with a dictionary
+												 2. Added current progress printing
+												 3. Modified the predictions loop such that instead of initialising counts for each possible label, every existing identified label is detected 												    and added to the dictionary
+												 4. Tested the algorithm for k=3 and k=5, implemented the value that worked better
